@@ -54,15 +54,6 @@ The full application includes a timed coding round with a Monaco editor, sample 
 
 The public site is [recrify.co](https://recrify.co). Service configuration and credentials belong in deployment environment variables, not in the repository.
 
-## Run this frontend locally
-
-```bash
-git clone https://github.com/darshankerkar/Recrify.git
-cd Recrify
-npm ci
-npm run dev
-```
-
 Set `VITE_API_URL` and the `VITE_FIREBASE_*` variables for your environment before starting the frontend. This checkout needs a compatible backend for authentication, data, interviews, and AI features. To run the whole application locally, use the instructions in [Recrify-Full-Setup](https://github.com/darshankerkar/Recrify-Full-Setup).
 
 ## Contributing
