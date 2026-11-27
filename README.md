@@ -2,8 +2,7 @@
 
 **Recruitment automation with interview integrity built in.** Recrify brings job posting, applications, resume screening, live interviews, coding assessments, and recruiter review into one hiring workflow. Its focus is to reduce opportunities for cheating in remote screening rounds and give recruiters useful signals when something needs attention.
 
-[Live platform](https://recrify.co) · [Full application setup](https://github.com/darshankerkar/Recrify-Full-Setup) · [Backend](https://github.com/darshankerkar/HireDesk-Backend)
-
+Demo Video
 [![Watch the Recrify demo](https://img.youtube.com/vi/nMn61d0CL9M/maxresdefault.jpg)](https://www.youtube.com/watch?v=nMn61d0CL9M)
 
 ## One platform for the hiring journey
