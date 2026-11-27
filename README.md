@@ -34,8 +34,6 @@ These signals help **reduce and review suspected cheating**; they are not proof 
 
 The full application includes a timed coding round with a Monaco editor, sample test cases, code execution, submission, and live code synchronization to the recruiter view. The round supports JavaScript, Python, Java, C++, and C. The candidate enters after the recruiter starts the round; the editor is available in fullscreen and locks when fullscreen is exited.
 
-The coding platform source is in [Recrify-Full-Setup](https://github.com/darshankerkar/Recrify-Full-Setup). This repository is a standalone frontend snapshot and does not contain the coding page, backend service, or ML service.
-
 ## Other platform capabilities
 
 - Recruiter and candidate dashboards with role-based access.
